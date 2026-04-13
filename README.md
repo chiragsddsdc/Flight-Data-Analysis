@@ -1,17 +1,17 @@
-# ✈️ Flight Data Analysis
+#  Flight Data Analysis
 
-## 📌 About
+##  About
 An exploratory data analysis (EDA) project analyzing **300,153 flight booking records** from various Indian airlines. Uncovered insights about pricing patterns based on airlines, departure/arrival times, source/destination cities, booking timing, and ticket class.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 - **Language:** Python
 - **Libraries:** Pandas, NumPy, Matplotlib, Seaborn
 
-## 📊 Dataset
+##  Dataset
 - **Total Records:** 300,153 flight bookings
 - **Features:** 11 columns including Airline, Flight, Source City, Departure Time, Stops, Arrival Time, Destination City, Class, Duration, Days Left, Price
 
-## 🔍 Analysis Questions Answered
+##  Analysis Questions Answered
 
 ### Q1. What are the airlines and their flight frequencies?
 - Identified 6 airlines in the dataset
@@ -51,14 +51,14 @@ An exploratory data analysis (EDA) project analyzing **300,153 flight booking re
 - Price varies across airlines even for similar routes
 - Time of departure and arrival impacts ticket pricing
 
-## 📂 Project Structure
+##  Project Structure
 ```
 ├── airlines_flights_data.csv         # Dataset
 ├── Flight_Data_Analysis.ipynb        # Jupyter Notebook
 └── README.md                         # Project Documentation
 ```
 
-## 🚀 How to Run
+##  How to Run
 1. Clone this repository
    ```bash
    git clone https://github.com/chiragsddsdc/flight-data-analysis.git
@@ -72,5 +72,5 @@ An exploratory data analysis (EDA) project analyzing **300,153 flight booking re
    jupyter notebook Flight_Data_Analysis.ipynb
    ```
 
-## 📬 Contact
+##  Contact
 - **Email:** chiragyadav2424@gmail.com
